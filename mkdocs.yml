@@ -1,0 +1,11 @@
+site_name: IDP-11078 Symlink Test Site
+site_description: Real-symlink validation fixtures
+nav:
+  - Home: index.md
+  - Validation: validation.md
+plugins:
+  - techdocs-core
+markdown_extensions:
+  - admonition
+  - tables
+  - fenced_code
