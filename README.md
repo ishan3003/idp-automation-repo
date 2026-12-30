@@ -1,1 +1,1 @@
-# idp-automation-repo
+/etc/hostname
