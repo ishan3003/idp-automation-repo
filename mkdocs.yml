@@ -9,3 +9,5 @@ markdown_extensions:
   - admonition
   - tables
   - fenced_code
+  - pymdownx.snippets:
+      base_path: !relative $docs_dir
