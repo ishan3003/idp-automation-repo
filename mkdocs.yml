@@ -3,6 +3,7 @@ site_description: Real-symlink validation fixtures
 nav:
   - Home: index.md
   - Validation: validation.md
+  - Internal README: README.md
 plugins:
   - techdocs-core
 markdown_extensions:
