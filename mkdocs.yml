@@ -1,9 +1,8 @@
 site_name: IDP-11078 Symlink Test Site
 site_description: Real-symlink validation fixtures
 nav:
-  - Home: index.md
+  - Home: README.md
   - Validation: validation.md
-  - Internal README: README.md
 plugins:
   - techdocs-core
 markdown_extensions:
