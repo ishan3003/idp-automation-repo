@@ -1,0 +1,3 @@
+site_name: nested
+nav:
+  - Home: index.md

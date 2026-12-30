@@ -1,11 +1,7 @@
-site_name: IDP-11078 Symlink Test Site
-site_description: Real-symlink validation fixtures
+site_name: IDP-11078 Monorepo Test
 nav:
   - Home: index.md
-  - Validation: validation.md
+  - Nested: '!include ./nested/mkdocs.yml'
 plugins:
   - techdocs-core
-markdown_extensions:
-  - admonition
-  - tables
-  - fenced_code
+  - monorepo
